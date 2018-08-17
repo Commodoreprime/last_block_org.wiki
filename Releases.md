@@ -9,3 +9,4 @@
 * [v0.5](https://github.com/Commodoreprime/last_block_org/raw/master/releases/lastblockorg%20v0.5.zip) Broken!
 * [v0.6](https://github.com/Commodoreprime/last_block_org/raw/master/releases/lastblockorg%20v0.6.zip)
 * [v0.7](https://github.com/Commodoreprime/last_block_org/raw/master/releases/lastblockorg%20v0.7.zip)
+* [v0.8](https://github.com/Commodoreprime/last_block_org/raw/master/releases/lastblockorg%20v0.8.zip)
