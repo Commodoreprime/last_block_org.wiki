@@ -11,3 +11,4 @@
 * [v0.7](https://github.com/Commodoreprime/last_block_org/raw/master/releases/lastblockorg%20v0.7.zip)
 * [v0.8](https://github.com/Commodoreprime/last_block_org/raw/master/releases/lastblockorg%20v0.8.zip)
 * [v0.8.1](https://github.com/Commodoreprime/last_block_org/raw/master/releases/lastblockorg%20v0.8.1.zip)
+* [v0.9](https://github.com/Commodoreprime/last_block_org/raw/master/releases/lastblockorg%20v0.9.zip)
